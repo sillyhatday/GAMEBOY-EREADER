@@ -27,6 +27,14 @@ This txt file is used by the other python script to pack its content into a boot
 
 You can then copy it to your flashcart or a flashable cartridge with FlashGBX. Compatibility is with the MBC5 mapper.
 
+### Dependencies (Optional)
+
+pillow is used for packing cover art. Falls back to slow method if unavailable.
+
+```
+pip install pillow numpy
+```
+
 ### epub2txt
 
 Simplest use:
